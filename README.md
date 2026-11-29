@@ -15,8 +15,8 @@
 | `03-document-generator` | 견적서·거래명세서 생성기 | 04-4 | 공개 |
 | `04-sales-dashboard` | 매출 분석 대시보드 | 05-2 | 공개 |
 | `05-simple-crm` | 소규모 고객관리 시스템 | 05-4 | 공개 |
-| `06-information-monitor` | 공고·정보 모니터링 | 07-1 | 준비 중 |
-| `07-ai-work-agent` | 나만의 AI 업무 에이전트 | 07-5 | 준비 중 |
+| `06-information-monitor` | 공고·정보 모니터링 | 07-1 | 공개 |
+| `07-ai-work-agent` | 나만의 AI 업무 에이전트 | 07-5 | 공개 |
 
 그 밖의 폴더는 다음과 같습니다.
 
