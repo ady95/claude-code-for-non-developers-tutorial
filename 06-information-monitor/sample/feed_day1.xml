@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>예시진흥원 (가상 기관) 공고</title>
+<link>https://example.com/notice</link>
+<description>연습용 가상 공고 피드입니다. 실제 기관의 공고가 아닙니다.</description>
+<item>
+<title>소상공인 정책자금 융자 계획 공고</title>
+<link>https://example.com/notice/112</link>
+<guid isPermaLink="true">https://example.com/notice/112</guid>
+<category>지원사업</category>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0900</pubDate>
+<description>2027년 1분기 정책자금 융자 계획을 안내합니다.</description>
+</item>
+<item>
+<title>수출 초보기업 해외 전시회 참가 지원</title>
+<link>https://example.com/notice/111</link>
+<guid isPermaLink="true">https://example.com/notice/111</guid>
+<category>지원사업</category>
+<pubDate>Wed, 02 Dec 2026 11:00:00 +0900</pubDate>
+<description>해외 전시회 부스 임차료를 지원합니다.</description>
+</item>
+<item>
+<title>전통시장 상인 대상 온라인 교육 취소 안내</title>
+<link>https://example.com/notice/110</link>
+<guid isPermaLink="true">https://example.com/notice/110</guid>
+<category>교육</category>
+<pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+<description>신청 인원 미달로 12월 교육이 취소되었습니다.</description>
+</item>
+<item>
+<title>1인 기업 업무 자동화 도구 도입 지원 시범사업</title>
+<link>https://example.com/notice/109</link>
+<guid isPermaLink="true">https://example.com/notice/109</guid>
+<category>지원사업</category>
+<pubDate>Wed, 02 Dec 2026 01:00:00 +0900</pubDate>
+<description>업무 자동화 도구 구독료를 일부 지원합니다. 디지털 역량 진단 포함.</description>
+</item>
+<item>
+<title>정보 시스템 점검에 따른 누리집 일시 중단 안내</title>
+<link>https://example.com/notice/108</link>
+<guid isPermaLink="true">https://example.com/notice/108</guid>
+<category>안내</category>
+<pubDate>Tue, 01 Dec 2026 20:00:00 +0900</pubDate>
+<description>12월 3일 새벽 2시부터 4시까지 서비스가 중단됩니다.</description>
+</item>
+<item>
+<title>스마트 공장 구축 지원사업 설명회 개최</title>
+<link>https://example.com/notice/107</link>
+<guid isPermaLink="true">https://example.com/notice/107</guid>
+<category>설명회</category>
+<pubDate>Tue, 01 Dec 2026 15:00:00 +0900</pubDate>
+<description>제조 중소기업 대상 설명회를 엽니다.</description>
+</item>
+<item>
+<title>소상공인 경영 컨설팅 지원 신청 마감 안내</title>
+<link>https://example.com/notice/106</link>
+<guid isPermaLink="true">https://example.com/notice/106</guid>
+<category>지원사업</category>
+<pubDate>Tue, 01 Dec 2026 10:00:00 +0900</pubDate>
+<description>신청이 마감되었습니다. 결과는 추후 안내합니다.</description>
+</item>
+<item>
+<title>지역 특산품 온라인 판로 개척 지원사업 공고</title>
+<link>https://example.com/notice/105</link>
+<guid isPermaLink="true">https://example.com/notice/105</guid>
+<category>지원사업</category>
+<pubDate>Tue, 01 Dec 2026 05:00:00 +0900</pubDate>
+<description>온라인 쇼핑몰 입점과 홍보를 지원합니다.</description>
+</item>
+<item>
+<title>2026년 하반기 직원 채용 최종 합격자 발표</title>
+<link>https://example.com/notice/104</link>
+<guid isPermaLink="true">https://example.com/notice/104</guid>
+<category>채용</category>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+<description>최종 합격자 명단은 개별 통보합니다.</description>
+</item>
+<item>
+<title>중소기업 AI 활용 교육 과정 수강생 모집</title>
+<link>https://example.com/notice/103</link>
+<guid isPermaLink="true">https://example.com/notice/103</guid>
+<category>교육</category>
+<pubDate>Mon, 30 Nov 2026 19:00:00 +0900</pubDate>
+<description>실무자를 위한 AI 업무 활용 교육을 무료로 운영합니다.</description>
+</item>
+<item>
+<title>청사 주차장 공사에 따른 이용 제한 안내</title>
+<link>https://example.com/notice/102</link>
+<guid isPermaLink="true">https://example.com/notice/102</guid>
+<category>안내</category>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0900</pubDate>
+<description>12월 첫째 주 주차장 일부 구역을 이용할 수 없습니다.</description>
+</item>
+<item>
+<title>2027년 소상공인 디지털 전환 지원사업 참여기업 모집</title>
+<link>https://example.com/notice/101</link>
+<guid isPermaLink="true">https://example.com/notice/101</guid>
+<category>지원사업</category>
+<pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+<description>온라인 판매와 업무 자동화 도입 비용을 지원합니다. 신청 기한 12월 15일.</description>
+</item>
+</channel>
+</rss>
