@@ -1,0 +1,11 @@
+# 실습하면서 만들어지는 폴더와 파일
+정리연습/
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# 편집기와 운영체제
+.vscode/
+.DS_Store
+Thumbs.db
