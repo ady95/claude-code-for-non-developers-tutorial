@@ -11,10 +11,10 @@
 | 폴더 | 프로젝트 | 책의 위치 | 상태 |
 |---|---|---|---|
 | `01-file-organizer` | 내 PC 파일 자동 정리 도구 | 02-5 | 공개 |
-| `02-excel-automation` | 여러 엑셀 파일 취합 및 검증 | 04-2 | 준비 중 |
-| `03-document-generator` | 견적서·거래명세서 생성기 | 04-4 | 준비 중 |
-| `04-sales-dashboard` | 매출 분석 대시보드 | 05-2 | 준비 중 |
-| `05-simple-crm` | 소규모 고객관리 시스템 | 05-4 | 준비 중 |
+| `02-excel-automation` | 여러 엑셀 파일 취합 및 검증 | 04-2 | 공개 |
+| `03-document-generator` | 견적서·거래명세서 생성기 | 04-4 | 공개 |
+| `04-sales-dashboard` | 매출 분석 대시보드 | 05-2 | 공개 |
+| `05-simple-crm` | 소규모 고객관리 시스템 | 05-4 | 공개 |
 | `06-information-monitor` | 공고·정보 모니터링 | 07-1 | 준비 중 |
 | `07-ai-work-agent` | 나만의 AI 업무 에이전트 | 07-5 | 준비 중 |
 
