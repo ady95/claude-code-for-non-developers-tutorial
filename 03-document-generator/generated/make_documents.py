@@ -381,9 +381,20 @@ def main() -> int:
         q["부가세"] = calc_vat(q["공급가액"])
         q["합계"] = q["공급가액"] + q["부가세"]
 
+        outs = {kind: OUTPUT_DIR / safe_filename(f"{kind}_{qno}_{name}.xlsx")
+                for kind in ("견적서", "거래명세서")}
+
+        # 이미 발행한 문서는 덮어쓰지 않는다. 고객에게 보낸 문서가 바뀌면 안 되기 때문이다.
+        # 다시 만들어야 할 때는 사람이 기존 파일을 직접 옮기거나 이름을 바꾼다.
+        existing = [p.name for p in outs.values() if p.exists()]
+        if existing:
+            skipped.append((qno, name, "이미 발행한 문서가 있어 건너뛰었습니다("
+                            + ", ".join(existing) + "). 다시 만들려면 기존 파일을 "
+                            "다른 폴더로 옮기거나 이름을 바꾼 뒤 실행해 주세요."))
+            continue
+
         ok = True
-        for kind in ("견적서", "거래명세서"):
-            out = OUTPUT_DIR / safe_filename(f"{kind}_{qno}_{name}.xlsx")
+        for kind, out in outs.items():
             try:
                 build_document(kind, q, customers[name], today).save(out)
                 made.append(out)
