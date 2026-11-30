@@ -1,5 +1,7 @@
 # 비개발자를 위한 Claude Code 따라하기 — 예제 저장소
 
+<a href="https://wikidocs.net/book/22393"><img src="images/book-cover.jpg" alt="비개발자를 위한 Claude Code 따라하기 표지" width="300"></a>
+
 위키독스 책 「비개발자를 위한 Claude Code 따라하기」의 실습 자료입니다.
 
 - 책: [https://wikidocs.net/book/22393](https://wikidocs.net/book/22393)
